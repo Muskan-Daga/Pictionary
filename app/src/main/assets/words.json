@@ -1,0 +1,30 @@
+{
+  "Easy": [
+    "Cat", "Dog", "Fish", "Bird", "Sun", "Moon", "Star", "Tree", "Flower", "House",
+    "Car", "Bus", "Bike", "Ball", "Book", "Phone", "Chair", "Table", "Bed", "Door",
+    "Pizza", "Apple", "Banana", "Ice cream", "Cookie", "Cake", "Bread", "Egg", "Milk", "Water",
+    "Swimming", "Running", "Jumping", "Sleeping", "Eating", "Smiling", "Waving", "Dancing", "Singing", "Reading",
+    "Birthday cake", "Red car", "Big tree", "Hot dog", "Rainbow", "Snowman", "Beach ball", "Brushing teeth", "Taking a bath", "Playing soccer"
+  ],
+  "Medium": [
+    "Rock concert", "Time travel", "Recycling", "Tightrope walker", "Broken heart", "Opening a gift",
+    "Magic trick", "Treasure map", "Haunted house", "Roller coaster", "Space station", "Underwater cave",
+    "Detective", "Superhero landing", "Pirate ship", "Dragon", "Unicorn", "Wizard hat",
+    "Skateboarding", "Rock climbing", "Bungee jumping", "Parachuting", "Surfing a wave", "Skiing downhill",
+    "Cooking dinner", "Baking cookies", "Gardening", "Fishing", "Camping", "Stargazing",
+    "Traffic jam", "Power outage", "Lost keys", "Missed the bus", "Alarm clock", "Heavy rain",
+    "Juggling", "Tug of war", "Three-legged race", "Egg and spoon race", "Hide and seek", "Musical chairs",
+    "Recycling bin", "Solar panel", "Wind turbine", "Electric car", "Robot vacuum", "Smart watch"
+  ],
+  "Difficult": [
+    "Procrastination", "Deja vu", "Butterflies in stomach", "Once in a blue moon", "Identity crisis", "Caught red-handed",
+    "Achilles heel", "Cold feet", "Piece of cake", "Spill the beans", "Hit the nail on the head", "Let the cat out of the bag",
+    "Schrodinger's cat", "Parallel universe", "Existential dread", "Midlife crisis", "Writer's block", "Analysis paralysis",
+    "Butterfly effect", "Domino effect", "Pyrrhic victory", "Trojan horse", "Achilles tendon", "Sisyphean task",
+    "Caught between a rock and a hard place", "Walking on eggshells", "Burning the midnight oil", "Barking up the wrong tree",
+    "The elephant in the room", "Opening Pandora's box", "Crossing the Rubicon", "Point of no return", "Thin ice",
+    "Glass ceiling", "Silver lining", "Perfect storm", "Tipping point", "False dawn", "Pyramid scheme",
+    "Stock market crash", "Inflation", "Supply chain", "Artificial intelligence", "Quantum entanglement", "Black hole",
+    "Renaissance painting", "Impressionist art", "Surrealist dream", "Optical illusion", "M.C. Escher stairs", "Impossible triangle"
+  ]
+}
